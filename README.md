@@ -1,109 +1,135 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,18:0f172a,42:0ea5e9,68:22c55e,100:f59e0b&text=WE1JIA&reversal=false&fontColor=f8fafc&fontSize=64&fontAlignY=38&desc=AI%20Automation%20%C3%97%20Content%20Systems%20%C3%97%20Frontend%20Craft&descAlignY=58&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&height=280&color=0:030712,14:0b1220,36:0ea5e9,62:06b6d4,84:22c55e,100:f59e0b&text=WE1JIA&fontColor=e2f1ff&fontSize=68&fontAlignY=38&desc=AI%20Workflows%20%2F%2F%20Content%20Systems%20%2F%2F%20Neon%20Interfaces&descAlignY=58&animation=twinkling)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=F8FAFC&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=980&height=100&lines=Build+useful+AI+workflows.;Turn+content+into+systems.;Ship+beautiful+frontend+experiences.;Make+automation+feel+like+magic.)](https://github.com/we1jia)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=7DE2FC&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=980&height=110&lines=undergraduate.exe%3F+just+kidding.;By+day%3A+human.+By+night%3A+README+overclocker.;Building+AI+workflows%2C+content+systems%2C+and+neon+UIs.;Looks+like+finals+week+energy%2C+not+actually+a+college+student.)](https://github.com/we1jia)
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=we1jia&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Automation-0f172a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Automation" />
-  <img src="https://img.shields.io/badge/Ship-Content%20Systems-14532d?style=for-the-badge&logo=buffer&logoColor=white" alt="Content Systems" />
-  <img src="https://img.shields.io/badge/Craft-Frontend%20Experience-7c2d12?style=for-the-badge&logo=vercel&logoColor=white" alt="Frontend Experience" />
+  <img src="https://komarev.com/ghpvc/?username=we1jia&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/badge/MODE-CYBER%20BUILDER-07111f?style=for-the-badge&logo=github&logoColor=7de2fc" alt="cyber builder" />
+  <img src="https://img.shields.io/badge/STATUS-NOT%20A%20STUDENT%20BTW-132238?style=for-the-badge&logo=hackthebox&logoColor=4ade80" alt="not a student" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20AUTOMATION-0f172a?style=for-the-badge&logo=openai&logoColor=ffffff" alt="AI automation" />
+  <img src="https://img.shields.io/badge/VIBE-TOO%20MUCH%20TECH%20GLOW-2b132b?style=for-the-badge&logo=vercel&logoColor=f9a8d4" alt="tech glow" />
 </p>
 
 </div>
 
-## 01. Signal
+## `boot.log`
 
-> 不只做 demo。更想把 AI、内容、自动化，做成真正能持续交付的系统。
+```bash
+$ whoami
+we1jia
 
-我是 `we1jia`，当前主要在折腾三件事：
+$ identity --verbose
+role=builder
+student_mode=false
+joke_mode=true
 
-- 把 AI 能力变成可重复、可交付、可运营的工作流
-- 把公众号内容生产做成真正可跑的流水线
-- 把前端体验做得更强、更顺手、更有记忆点
+$ patch-notes
+- 看起来像大学生期末周熬夜做出来的
+- 实际不是大学生
+- 只是对科技风和控制台氛围有点上头
+
+$ focus --now
+AI workflows
+content systems
+frontend with dangerous amounts of taste
+```
+
+> 我更喜欢把 AI、内容、自动化和界面设计，做成真正能跑、能交付、还能让人记住的系统，而不是一堆看起来厉害但落不了地的 demo。
 
 ---
 
-## 02. What I'm Building
+## `system.profile`
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>AI Workflow Engine</h3>
-      <p>研究从信息采集、内容生成、素材处理到最终发布的完整自动化链路，让 AI 不停留在聊天框里。</p>
+      <h3>AI Workflow Lab</h3>
+      <p>把信息采集、生成、整理、发布串成完整链路，让 AI 不只是回答问题，而是真的开始干活。</p>
     </td>
     <td width="33%" valign="top">
-      <h3>WeChat Content Pipeline</h3>
-      <p>围绕公众号成稿、R2 图床、远端发布节点、草稿箱创建，打通稳定的内容生产系统。</p>
+      <h3>Content Ops Engine</h3>
+      <p>围绕公众号成稿、素材处理、R2 图床、草稿箱发布，持续打磨一套内容生产系统。</p>
     </td>
     <td width="33%" valign="top">
-      <h3>Frontend With Taste</h3>
-      <p>不满足于“能用就行”的页面，更偏爱有节奏、有气质、有品牌记忆点的界面表达。</p>
+      <h3>Frontend Signal Design</h3>
+      <p>不做普通页面。更偏爱有气压感、速度感、编辑感和科技质感的视觉表达。</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 03. Tech Field
+## `loadout.stack`
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/Vue-111827?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF" />
-  <img src="https://img.shields.io/badge/Cloudflare%20R2-111827?style=flat-square&logo=cloudflare&logoColor=F38020" />
+  <img src="https://img.shields.io/badge/JavaScript-08121f?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TypeScript-08121f?style=flat-square&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Vue-08121f?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
+  <img src="https://img.shields.io/badge/React-08121f?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-08121f?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Node.js-08121f?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+  <img src="https://img.shields.io/badge/Python-08121f?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/MySQL-08121f?style=flat-square&logo=mysql&logoColor=4479A1" />
+  <img src="https://img.shields.io/badge/Cloudflare%20R2-08121f?style=flat-square&logo=cloudflare&logoColor=F38020" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-08121f?style=flat-square&logo=githubactions&logoColor=2088FF" />
 </p>
 
 ```text
-Now exploring:
-AI Agents / Browser Automation / Content Ops / Prompt-to-System / Readable UI
+current_modules = [
+  "AI Agents",
+  "Browser Automation",
+  "Prompt-to-System",
+  "WeChat Content Pipeline",
+  "Readable but aggressive frontend aesthetics"
+]
 ```
 
 ---
 
-## 04. Current Missions
+## `mission.matrix`
 
 ```yaml
 mission_01:
-  name: "AI 内容生产流水线"
-  target: "从选题、写稿、配图、上传、发布到回收结果，形成闭环"
+  codename: "workflow-core"
+  target: "把 AI 从聊天框里拖出来，接到真实工作流里"
 
 mission_02:
-  name: "自动化交付系统"
-  target: "把零散脚本升级成稳定工作流，减少重复劳动"
+  codename: "content-factory"
+  target: "把内容生产做成可以稳定运行的系统，不靠临时发挥"
 
 mission_03:
-  name: "更高级的前端表达"
-  target: "让产品首页、着陆页、个人展示页更有冲击力和辨识度"
+  codename: "interface-glow"
+  target: "让首页、着陆页、个人展示页更像未来设备，而不是普通网页"
 ```
 
 ---
 
-## 05. Operating Style
+## `signal.table`
 
 <table>
   <tr>
-    <td>Think in systems</td>
-    <td>Design for delivery</td>
-    <td>Automate the boring parts</td>
+    <td><strong>style</strong></td>
+    <td>科技风、终端感、霓虹感、系统感</td>
   </tr>
   <tr>
-    <td>内容不是一次性产物，而是可复用资产</td>
-    <td>页面不是截图，而是能转化的体验</td>
-    <td>脚本不是炫技，而是为了真正省时间</td>
+    <td><strong>working mode</strong></td>
+    <td>先搭结构，再堆细节，最后把质感拉满</td>
+  </tr>
+  <tr>
+    <td><strong>design bias</strong></td>
+    <td>拒绝平庸白板页面，偏爱强识别度界面</td>
+  </tr>
+  <tr>
+    <td><strong>personality patch</strong></td>
+    <td>嘴上开玩笑，手上做系统</td>
   </tr>
 </table>
 
 ---
 
-## 06. Connect
+## `connect.port`
 
 <p>
   <a href="https://github.com/we1jia">
@@ -113,7 +139,8 @@ mission_03:
 
 <div align="center">
 
-### Build boldly. Ship beautifully. Repeat.
+### Build weird. Ship sharp. Stay luminous.
+
+![footer](https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0ea5e9,50:22c55e,100:f59e0b&section=footer)
 
 </div>
-  
