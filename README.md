@@ -2,7 +2,6 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&height=280&color=0:030712,14:0b1220,36:0ea5e9,62:06b6d4,84:22c55e,100:f59e0b&text=WE1JIA&fontColor=e2f1ff&fontSize=68&fontAlignY=38&desc=AI%20Workflows%20%2F%2F%20Content%20Systems%20%2F%2F%20Neon%20Interfaces&descAlignY=58&animation=twinkling)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=7DE2FC&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=980&height=110&lines=undergraduate.exe%3F+just+kidding.;By+day%3A+human.+By+night%3A+README+overclocker.;Building+AI+workflows%2C+content+systems%2C+and+neon+UIs.;Looks+like+finals+week+energy%2C+not+actually+a+college+student.)](https://github.com/we1jia)
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=we1jia&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="profile views" />
